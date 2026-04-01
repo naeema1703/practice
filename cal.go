@@ -15,6 +15,10 @@ func main() {
 		fmt.Println("Enter first number:")
 		fmt.Scan(&input1)
 
+		if input1 == "exit" {
+			return
+		}
+
 		num1, err1 := strconv.Atoi(input1)
 		if err1 != nil {
 			fmt.Println("error: must be a number")
@@ -24,13 +28,17 @@ func main() {
 		fmt.Println("Enter Second number:")
 		fmt.Scan(&input2)
 
+		if input2 == "exit" {
+			return
+		}
+
 		num2, err2 := strconv.Atoi(input2)
 		if err2 != nil {
 			fmt.Println("error: must be a number")
 			continue
 		}
 
-		fmt.Println("operator: [1] Add [2] Substract [3] Multiply [4] Division [5] Quit [6]Help")
+		fmt.Println("operator: [1] Add [2] Substract [3] Multiply [4] Division [5]Help")
 		fmt.Scan(&operator)
 		switch operator {
 		case "1":
@@ -47,11 +55,11 @@ func main() {
 			}
 			fmt.Println(num1 / num2)
 
-		case "5":
+			//case "5":
 			fmt.Println("Thanks for your time")
 			continue
 
-		case "help":
+		case "5":
 			fmt.Println("available command")
 			fmt.Println("1 ---> add two number")
 			fmt.Println("2 ---> substract two number")
@@ -61,11 +69,14 @@ func main() {
 			fmt.Println("Example:")
 			fmt.Println("  Enter: 10, 5, then choose 1 → Result: 15")
 
+		case "exit":
+			fmt.Println("nice to meet you, gud bye")
+			return
 		default:
 			fmt.Println("Not a valid input, type 'help' for guidance")
 
 		}
-
+		break
 	}
 
 }
