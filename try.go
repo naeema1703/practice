@@ -16,8 +16,13 @@ func main() {
 	// 	list = append(list, "me")
 	// }
 	// fmt.Println
-	naeema := []string{"me", "and", "you"}
-	newSlice := []string{}
-	newSlice = append(newSlice, naeema[0], naeema[2])
-	fmt.Println(newSlice)
+	// naeema := []string{"me", "and", "you"}
+	// newSlice := []string{}
+	// newSlice = append(newSlice, naeema[0], naeema[2])
+	// fmt.Println(newSlice)
+	m := []string{"cat", "dog", "fish", "bird", "lion"}
+	nSlice := []string{}
+
+	nSlice = append(nSlice, m[2], m[4])
+	fmt.Println(nSlice)
 }
