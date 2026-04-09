@@ -7,7 +7,17 @@ func main() {
 	// 	sl = append(sl, 6, 7, 8, 9)
 	// 	fmt.Println(sl)
 
-	l2e := []string{"me", "you", "us"}
-	l2e = append(l2e, "we")
-	fmt.Println(l2e)
+	// l2e := []string{"me", "you", "us"}
+	// l2e = append(l2e, "we")
+	// fmt.Println(l2e)
+
+	// list := []string{}
+	// for v := 0; v <= 5; v++ {
+	// 	list = append(list, "me")
+	// }
+	// fmt.Println
+	naeema := []string{"me", "and", "you"}
+	newSlice := []string{}
+	newSlice = append(newSlice, naeema[0], naeema[2])
+	fmt.Println(newSlice)
 }
