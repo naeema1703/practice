@@ -1,8 +1,11 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+	"strings"
+)
 
-func main() {
+func hex(s string) bool {
 	// 	sl := []int{1, 3, 5}
 	// 	sl = append(sl, 6, 7, 8, 9)
 	// 	fmt.Println(sl)
@@ -26,11 +29,32 @@ func main() {
 	// nSlice = append(nSlice, m[2], m[4])
 	// fmt.Println(nSlice)
 
-	try := []int{10, 20, 30, 40, 50, 60, 70}
-	newSlice := []int{}
-	for i := 3; i <= 6; i++ {
-		newSlice = append(newSlice, try[i])
-	}
-	fmt.Println(newSlice)
+	// try := []int{10, 20, 30, 40, 50, 60, 70}
+	// newSlice := []int{}
+	// for i := 3; i <= 6; i++ {
+	// 	newSlice = append(newSlice, try[i])
+	// }
+	// fmt.Println(newSlice)
 
+	// num := []int{5, 12, 3, 18, 7, 25, 9, 30}
+	// newS := []int{}
+
+	// for v := 0; v < 8; v++ {
+	// 	if num[v] > 10 {
+	// 		newS = append(newS, num[v])
+	// 	}
+	// }
+	// fmt.Println(newS)
+
+	check := strings.Fields(s)
+	for i := 0; i < len(check); i++ {
+		if check[i] == "(hex)" {
+			return true
+		}
+	}
+	return false
+}
+func main() {
+	fmt.Println(hex("i have 4 (hex) car"))
+	fmt.Println(hex("they are 2 people here"))
 }
