@@ -5,7 +5,7 @@ import (
 	"strings"
 )
 
-func hex(s string) bool {
+func hex(s string) string {
 	// 	sl := []int{1, 3, 5}
 	// 	sl = append(sl, 6, 7, 8, 9)
 	// 	fmt.Println(sl)
@@ -48,13 +48,19 @@ func hex(s string) bool {
 
 	check := strings.Fields(s)
 	for i := 0; i < len(check); i++ {
-		if check[i] == "(hex)" {
-			return true
+		if check[i] == "(bin)" {
+			return check[i-1]
+
+			//return true
+			// } else if check[i] == "(bin)" {
+			//return true
+		} else if check[i] == "(hex)" {
+			return check[i-1]
 		}
 	}
-	return false
+	return ""
 }
 func main() {
-	fmt.Println(hex("i have 4 (hex) car"))
-	fmt.Println(hex("they are 2 people here"))
+	fmt.Println(hex("i have fourty  car (hex)"))
+	// fmt.Println(hex("they are 2 (bin) people here"))
 }
