@@ -20,9 +20,17 @@ func main() {
 	// newSlice := []string{}
 	// newSlice = append(newSlice, naeema[0], naeema[2])
 	// fmt.Println(newSlice)
-	m := []string{"cat", "dog", "fish", "bird", "lion"}
-	nSlice := []string{}
+	// m := []string{"cat", "dog", "fish", "bird", "lion"}
+	// nSlice := []string{}
 
-	nSlice = append(nSlice, m[2], m[4])
-	fmt.Println(nSlice)
+	// nSlice = append(nSlice, m[2], m[4])
+	// fmt.Println(nSlice)
+
+	try := []int{10, 20, 30, 40, 50, 60, 70}
+	newSlice := []int{}
+	for i := 3; i <= 6; i++ {
+		newSlice = append(newSlice, try[i])
+	}
+	fmt.Println(newSlice)
+
 }
