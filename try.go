@@ -61,6 +61,6 @@ func hex(s string) string {
 	return ""
 }
 func main() {
-	fmt.Println(hex("i have fourty  car (hex)"))
+	fmt.Println(hex("i have fourty (bin)  car (hex)"))
 	// fmt.Println(hex("they are 2 (bin) people here"))
 }
