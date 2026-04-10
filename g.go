@@ -9,7 +9,7 @@ import (
 func Bin(n string) string {
 	check := strings.Fields(n)
 
-	for v := 1; v < len(check); v++ {
+	for v := 0; v < len(check); v++ {
 		if check[v] == "(bin)" {
 			cas, _ := strconv.ParseInt(check[v-1], 2, 64)
 			check[v-1] = strconv.FormatInt(cas, 10)
@@ -26,5 +26,5 @@ func Bin(n string) string {
 }
 
 func main() {
-	fmt.Println(Bin("is 1010 (bin) a binery number. 1E (hex) files"))
+	fmt.Println(Bin("is 101010 (bin) a binery number. 1E (hex) files"))
 }
